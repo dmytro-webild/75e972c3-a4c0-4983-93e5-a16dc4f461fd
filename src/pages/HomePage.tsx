@@ -143,6 +143,29 @@ export default function HomePage() {
 
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
+          videosSectionLabel="KUNDENSTIMMEN & FALLSTUDIEN"
+          videosSectionTitle="Echte Ergebnisse & Praxisberichte unserer Kunden"
+          videosSectionDescription="Sieh selbst, wie Handwerksbetriebe mit unserer Social-Media-Betreuung Sichtbarkeit aufbauen und neue Ergebnisse erzielen."
+          videos={[
+            {
+              vimeoId: "1256122888",
+              title: "Kundenstimme Handwerksbetrieb",
+              subtitle: "Erfahrungen mit unserer Social-Media-Betreuung",
+              tag: "Kundenstimme"
+            },
+            {
+              vimeoId: "1256122880",
+              title: "Fallstudie & Praxis-Einblick",
+              subtitle: "Monatliche Medientage & Veröffentlichung",
+              tag: "Fallstudie"
+            },
+            {
+              vimeoId: "1256122876",
+              title: "Praxisbericht Handwerk",
+              subtitle: "Authentische Videoaufnahmen vor Ort",
+              tag: "Kundenstimme"
+            }
+          ]}
           label="PERSÖNLICH. NICHT AUSTAUSCHBAR."
           quote="Wir wollen Handwerksbetriebe so präsentieren, wie sie es verdient haben: mit echten Mitarbeitern, echten Projekten und einer professionellen Außendarstellung."
           name="Abdullah Keser"

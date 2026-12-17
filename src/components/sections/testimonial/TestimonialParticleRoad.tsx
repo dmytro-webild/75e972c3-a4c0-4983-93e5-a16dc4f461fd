@@ -7,7 +7,39 @@ import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
+export type TestimonialVideo = {
+  vimeoId: string;
+  title: string;
+  subtitle?: string;
+  tag?: string;
+};
+
+const DEFAULT_VIDEOS: TestimonialVideo[] = [
+  {
+    vimeoId: "1256122888",
+    title: "Kundenstimme Handwerksbetrieb",
+    subtitle: "Erfahrungen mit unserer Social-Media-Betreuung",
+    tag: "Kundenstimme",
+  },
+  {
+    vimeoId: "1256122880",
+    title: "Fallstudie & Praxis-Einblick",
+    subtitle: "Monatliche Medientage & Veröffentlichung",
+    tag: "Fallstudie",
+  },
+  {
+    vimeoId: "1256122876",
+    title: "Praxisbericht Handwerk",
+    subtitle: "Authentische Videoaufnahmen vor Ort",
+    tag: "Kundenstimme",
+  },
+];
+
 type TestimonialParticleRoadProps = {
+  videosSectionLabel?: string;
+  videosSectionTitle?: string;
+  videosSectionDescription?: string;
+  videos?: TestimonialVideo[];
   label?: string;
   quote?: string;
   name?: string;
@@ -20,56 +52,140 @@ type TestimonialParticleRoadProps = {
 };
 
 const TestimonialParticleRoad = ({
-  label,
-  quote = "Turnaround went from twelve minutes to under two in the first month.",
-  name = "Dana Whitfield",
-  role,
-  company,
-  avatarSrc,
-  avatarAlt,
+  videosSectionLabel = "KUNDENSTIMMEN & FALLSTUDIEN",
+  videosSectionTitle = "Echte Ergebnisse & Praxisberichte unserer Kunden",
+  videosSectionDescription = "Sieh selbst, wie Handwerksbetriebe mit unserer Social-Media-Betreuung Sichtbarkeit aufbauen und neue Ergebnisse erzielen.",
+  videos = DEFAULT_VIDEOS,
+  label = "PERSÖNLICH. NICHT AUSTAUSCHBAR.",
+  quote = "Wir wollen Handwerksbetriebe so präsentieren, wie sie es verdient haben: mit echten Mitarbeitern, echten Projekten und einer professionellen Außendarstellung.",
+  name = "Abdullah Keser",
+  role = "Geschäftsführer",
+  company = "Marketing Werk GmbH",
+  avatarSrc = "https://werk-that-works.lovable.app/__l5e/assets-v1/f7b29f25-4651-4bfc-a691-0267eeb6a7a3/team5.webp",
+  avatarAlt = "Abdullah Keser - Geschäftsführer Marketing Werk GmbH",
   ariaLabel,
   className,
 }: TestimonialParticleRoadProps) => {
   const reduce = useReducedMotion();
-  const kit = useKitMotion();
+  const { slow, ease, distance } = useKitMotion();
   const text = quote.trim().replace(/^["“”']+|["“”']+$/g, "");
   const meta = [role, company].filter(Boolean).join(", ");
 
   return (
-    <section data-particle="ambient" aria-label={ariaLabel ?? `Testimonial from ${name}`} className={cn("relative z-[1] text-deep-foreground", className)}>
-      <div className="pointer-events-none absolute inset-0 [background:radial-gradient(ellipse_55%_42%_at_50%_50%,color-mix(in_srgb,var(--deep)_62%,transparent),transparent)]" />
-      <div className="relative flex min-h-[max(100svh,32rem)] items-center">
-        <figure className="mx-auto flex w-[var(--container)] flex-col items-center text-center">
-          {label && <p className="text-[length:var(--text-body-lg)] leading-[1.3] text-[color-mix(in_srgb,var(--deep-foreground)_65%,var(--deep))]">{label}</p>}
-          <blockquote className={cn("max-w-[18em] text-[length:var(--text-h2)]", label && "mt-[clamp(0.75rem,1.4vw,1.25rem)]")}>
+    <section aria-label={ariaLabel ?? videosSectionTitle ?? "Kundenstimmen und Fallstudien"} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
+      <div className="mx-auto w-[var(--container)]">
+        {/* Videos Header & Grid */}
+        <div className="flex flex-col items-center text-center">
+          {videosSectionLabel && (
+            <div className="flex items-center gap-[0.625rem] mb-[clamp(0.5rem,1vw,0.75rem)]">
+              <div aria-hidden="true" className="size-[0.5rem] shrink-0 rounded-full bg-accent" />
+              <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground [overflow-wrap:anywhere]">
+                {videosSectionLabel}
+              </p>
+            </div>
+          )}
+          {videosSectionTitle && (
+            <TerminalTitleSweep
+              text={videosSectionTitle}
+              className="mx-auto max-w-[18em] text-balance text-center text-[length:var(--text-h1)] leading-[1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+            />
+          )}
+          {videosSectionDescription && (
+            <p className="mt-[clamp(1rem,1.8vw,1.5rem)] max-w-2xl text-pretty text-center text-[length:var(--text-body-lg)] leading-[1.4] tracking-[0.02em] text-muted-foreground [overflow-wrap:anywhere]">
+              {videosSectionDescription}
+            </p>
+          )}
+
+          {/* Videos Grid */}
+          {videos && videos.length > 0 && (
+            <div className="mt-[clamp(2.5rem,5vw,4rem)] grid w-full grid-cols-1 gap-[var(--gap)] md:grid-cols-3">
+              {videos.map((video, idx) => (
+                <motion.article
+                  key={video.vimeoId || idx}
+                  initial={reduce ? false : { opacity: 0, y: distance }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+                  transition={{ duration: slow, ease, delay: idx * 0.1 }}
+                  className="kit-card @container flex h-full flex-col p-[clamp(1.25rem,2vw,1.5rem)]"
+                >
+                  <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[calc(var(--radius-card)-0.5rem)] bg-black/90 border border-border/40 shadow-md">
+                    <iframe
+                      src={`https://player.vimeo.com/video/${video.vimeoId}?badge=0&autopause=0&player_id=0&app_id=58479`}
+                      className="absolute inset-0 size-full border-0"
+                      allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+                      title={video.title}
+                      allowFullScreen
+                    />
+                  </div>
+                  <div className="flex min-w-0 flex-col gap-2 pt-4 text-left">
+                    {video.tag && (
+                      <div className="flex">
+                        <span className="inline-flex items-center gap-1.5 rounded-[var(--radius-button)] bg-accent/15 px-2.5 py-0.5 font-mono text-[0.75rem] font-semibold uppercase tracking-[var(--label-tracking)] text-accent-foreground border border-accent/25">
+                          <span aria-hidden="true" className="inline-block size-1.5 rounded-full bg-accent" />
+                          {video.tag}
+                        </span>
+                      </div>
+                    )}
+                    <h3 className="text-[length:var(--text-body-lg)] font-[family:var(--font-heading)] font-[var(--heading-weight)] leading-[1.35] tracking-[-0.01em] text-card-foreground [overflow-wrap:anywhere]">
+                      {video.title}
+                    </h3>
+                    {video.subtitle && (
+                      <p className="text-[length:var(--text-body)] leading-[1.4] tracking-[0.01em] text-muted-foreground [overflow-wrap:anywhere]">
+                        {video.subtitle}
+                      </p>
+                    )}
+                  </div>
+                </motion.article>
+              ))}
+            </div>
+          )}
+        </div>
+
+        {/* Founder Quote */}
+        <motion.figure
+          initial={reduce ? false : { opacity: 0, y: distance }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+          transition={{ duration: slow, ease, delay: 0.2 }}
+          className="kit-card relative mt-[clamp(3rem,6vw,4.5rem)] flex w-full flex-col items-center text-center p-[clamp(2rem,4vw,3.5rem)] overflow-hidden"
+        >
+          {label && (
+            <div className="flex items-center gap-[0.625rem] mb-[clamp(1rem,2vw,1.5rem)]">
+              <div aria-hidden="true" className="size-[0.5rem] shrink-0 rounded-full bg-accent" />
+              <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground [overflow-wrap:anywhere]">
+                {label}
+              </p>
+            </div>
+          )}
+          <blockquote className="max-w-[28em]">
             <TerminalTitleSweep
               tag="p"
               text={`“${text}”`}
-              from="color-mix(in srgb, var(--deep-foreground) 22%, var(--deep))"
-              final="var(--deep-foreground)"
-              className="text-balance leading-[1.1] tracking-[-0.03em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+              className="text-balance text-[length:var(--text-h2)] leading-[1.15] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] text-card-foreground [overflow-wrap:anywhere]"
             />
           </blockquote>
-          <motion.figcaption
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.6 }}
-            transition={{ duration: kit.base, ease: kit.ease, delay: 0.15 }}
-            className="mt-[clamp(2rem,4vw,3rem)] flex max-w-full flex-col items-center gap-[1rem] border-t border-[color-mix(in_srgb,var(--deep-foreground)_20%,transparent)] pt-[clamp(1.25rem,2vw,1.75rem)] text-center sm:flex-row sm:text-left"
-          >
-            {avatarSrc && <Media src={avatarSrc} alt={avatarAlt ?? name} loading="lazy" decoding="async" className="size-[3rem] shrink-0 rounded-full object-cover" />}
-            <div className="flex min-w-0 flex-col items-center gap-[0.375rem] sm:items-start">
-              <p className="text-[length:var(--text-body)] font-medium leading-[1.2] [overflow-wrap:anywhere]">{name}</p>
+          <figcaption className="mt-[clamp(1.75rem,3vw,2.5rem)] flex w-full max-w-md flex-col items-center justify-center gap-3 border-t border-border/60 pt-[clamp(1.25rem,2vw,1.75rem)] text-center sm:flex-row sm:text-left">
+            {avatarSrc && (
+              <Media
+                src={avatarSrc}
+                alt={avatarAlt ?? name}
+                loading="lazy"
+                decoding="async"
+                className="size-[3.25rem] shrink-0 rounded-full border border-border/50 object-cover shadow-sm"
+              />
+            )}
+            <div className="flex min-w-0 flex-col items-center gap-0.5 sm:items-start">
+              <p className="text-[length:var(--text-body-lg)] font-medium leading-[1.2] text-card-foreground [overflow-wrap:anywhere]">
+                {name}
+              </p>
               {meta && (
-                <div className="font-mono text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)] text-[color-mix(in_srgb,var(--deep-foreground)_65%,var(--deep))] [overflow-wrap:anywhere]">
-                  {role && <p className="inline">{role}</p>}
-                  {role && company && <p aria-hidden="true" className="inline">, </p>}
-                  {company && <p className="inline">{company}</p>}
-                </div>
+                <p className="font-mono text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground [overflow-wrap:anywhere]">
+                  {meta}
+                </p>
               )}
             </div>
-          </motion.figcaption>
-        </figure>
+          </figcaption>
+        </motion.figure>
       </div>
     </section>
   );
