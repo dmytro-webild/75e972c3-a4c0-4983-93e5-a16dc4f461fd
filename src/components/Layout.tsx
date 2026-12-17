@@ -19,6 +19,10 @@ export default function Layout() {
               href: "#work"
             },
             {
+              name: "Kundenstimmen",
+              href: "#testimonial-particle-road-1"
+            },
+            {
               name: "Mehr als Präsenz",
               href: "#pricing"
             },
