@@ -47,7 +47,7 @@ export default function HomePage() {
               label: "Monatliche Medientage",
               title: "Wir kommen zu dir. Nicht nur in deinen E-Mail-Posteingang.",
               description: "Unsere Videografen kommen regelmäßig direkt in deinen Betrieb, auf die Baustelle oder zu deinen Projekten. So entstehen echte Inhalte, die dein Unternehmen glaubwürdig zeigen.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/89b9a9ea-351b-4032-8348-92fd6ed539dc/content.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/89b9a9ea-351b-4032-8348-92fd6ed539dc/content.webp?_wi=2",
               imageAlt: "Monatlicher Medientag vor Ort im Handwerksbetrieb",
               cta: {
                 text: "Mehr erfahren",
@@ -58,7 +58,7 @@ export default function HomePage() {
               label: "Video- und Fotoproduktion",
               title: "Content, der nach deinem Betrieb aussieht.",
               description: "Professionelle Aufnahmen deiner Mitarbeiter, Projekte, Arbeitsabläufe und Leistungen – statt austauschbarer Stockbilder.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/7882a696-32d3-426c-83a1-e3905b64cbbf/werk-reel-01.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/7882a696-32d3-426c-83a1-e3905b64cbbf/werk-reel-01.webp?_wi=2",
               imageAlt: "Foto und Videoproduktion vor Ort auf der Baustelle",
               cta: {
                 text: "Mehr erfahren",
@@ -69,7 +69,7 @@ export default function HomePage() {
               label: "Reels, Beiträge und Karussells",
               title: "Aus Aufnahmen werden hochwertige Inhalte.",
               description: "Wir schneiden Kurzvideos, bearbeiten Fotos, gestalten Beiträge und erstellen Karussells, die deine Arbeit professionell präsentieren.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/d32ef3fa-b6be-41b0-9dac-b1de45aaa1e1/werk-reel-02.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/d32ef3fa-b6be-41b0-9dac-b1de45aaa1e1/werk-reel-02.webp?_wi=2",
               imageAlt: "High-End Social Media Reels und Karussells",
               cta: {
                 text: "Mehr erfahren",
@@ -80,7 +80,7 @@ export default function HomePage() {
               label: "Texte und Redaktionsplanung",
               title: "Nicht einfach posten. Mit Konzept kommunizieren.",
               description: "Wir planen passende Themen, formulieren die Beiträge und koordinieren die Veröffentlichung.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/1de86e79-2c90-4c2d-93cc-85949aa6b07f/werk-reel-04.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/1de86e79-2c90-4c2d-93cc-85949aa6b07f/werk-reel-04.webp?_wi=2",
               imageAlt: "Strukturierte Redaktionsplanung und Texterstellung",
               cta: {
                 text: "Mehr erfahren",
@@ -91,7 +91,7 @@ export default function HomePage() {
               label: "Facebook und Instagram",
               title: "Dein Betrieb bleibt professionell präsent.",
               description: "Wir übernehmen die redaktionelle Betreuung deiner Social-Media-Kanäle und sorgen für eine strukturierte Umsetzung der vereinbarten Inhalte.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/00efbc80-e6f5-43e0-892e-3412d74e49b2/werk-reel-05.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/00efbc80-e6f5-43e0-892e-3412d74e49b2/werk-reel-05.webp?_wi=2",
               imageAlt: "Professioneller Auftritt auf Facebook und Instagram",
               cta: {
                 text: "Mehr erfahren",
@@ -102,7 +102,7 @@ export default function HomePage() {
               label: "Google-Unternehmensprofil",
               title: "Auch bei Google professionell auftreten.",
               description: "Wir optimieren und pflegen im Komplettpaket dein Google-Unternehmensprofil, damit Informationen und Unternehmensdarstellung aktuell, vollständig und überzeugend sind.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/dc392441-65c0-4c89-887e-e77b4d9f9039/werk-reel-06.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/dc392441-65c0-4c89-887e-e77b4d9f9039/werk-reel-06.webp?_wi=2",
               imageAlt: "Optimiertes Google Unternehmensprofil",
               cta: {
                 text: "Mehr erfahren",
@@ -166,7 +166,7 @@ export default function HomePage() {
                 "Mitarbeiter und Projekte im Fokus",
                 "Glaubwürdige Außendarstellung ohne Stockfotos"
               ],
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/4dc7dc15-476f-4f56-af2f-fb7f0c51d06b/pain-unanswered.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/4dc7dc15-476f-4f56-af2f-fb7f0c51d06b/pain-unanswered.webp?_wi=2",
               imageAlt: "Authentische Einblicke in Handwerksprojekte",
               cta: {
                 text: "Jetzt anfragen",
@@ -182,7 +182,7 @@ export default function HomePage() {
                 "Betreuung von Instagram & Facebook",
                 "Pflege des Google-Unternehmensprofils"
               ],
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/6231e7ad-e5eb-4c2b-b6aa-7eb972ab2dd8/pain-sidelined.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/6231e7ad-e5eb-4c2b-b6aa-7eb972ab2dd8/pain-sidelined.webp?_wi=2",
               imageAlt: "Regionale Online-Präsenz für Handwerksbetriebe",
               cta: {
                 text: "Jetzt anfragen",
@@ -198,7 +198,7 @@ export default function HomePage() {
                 "Moderne Videoclips aus dem Alltag",
                 "Einblick in Unternehmenskultur & Team"
               ],
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/02a714c0-7e2d-4da8-bf92-9a667599416d/pain-no-strategy.webp",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/02a714c0-7e2d-4da8-bf92-9a667599416d/pain-no-strategy.webp?_wi=2",
               imageAlt: "Mitarbeitergewinnung und Employer Branding im Handwerk",
               cta: {
                 text: "Jetzt anfragen",
