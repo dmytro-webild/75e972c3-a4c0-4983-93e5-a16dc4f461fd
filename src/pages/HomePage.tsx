@@ -22,9 +22,9 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Social Media Agentur"
-          title="Wir skalieren Ihr Handwerk"
-          description="Schluss mit Zeitverschwendung. Wir übernehmen Ihre Content-Produktion für messbar mehr Fachkräfte und neue Aufträge."
+          label="Social Media Marketing aus Delmenhorst"
+          title="Dein Handwerk ist professionell.Dein Social Media sollte es auch sein."
+          description="Du lieferst jeden Tag gute Arbeit. Wir sorgen dafür, dass man sie auch online sieht. Mit monatlichen Medientagen, eigenen Videografen und professionellem Social-Media-Management – von der Aufnahme bis zur Veröffentlichung."
           primaryButton={{
             text: "Erstgespräch buchen",
             href: "#contact"
@@ -40,13 +40,13 @@ export default function HomePage() {
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
           label="Vollständige Betreuung"
-          title="Alles aus einer Hand"
-          description="Von der Strategie über die Videoproduktion bis hin zur Schaltung zielgerichteter Werbeanzeigen für Ihr Handwerk."
+          title=" Ein Komplettpaket. Alles, was dein Social Media professionell macht."
+          description="Von der ersten Idee bis zum fertigen Beitrag. Wir übernehmen die operative Umsetzung – abgestimmt auf deinen Betrieb."
           items={[
             {
-              label: "Content",
-              title: "Professionelle Videos",
-              description: "Unser Kamerateam kommt direkt in Ihren Betrieb und filmt Ihren Arbeitsalltag in höchster Bildqualität.",
+              label: "Monatliche Medientage",
+              title: "Wir kommen zu dir. Nicht nur in deinen E-Mail-Posteingang.",
+              description: "Unsere Videografen kommen regelmäßig direkt in deinen Betrieb, auf die Baustelle oder zu deinen Projekten. So entstehen echte Inhalte, die dein Unternehmen glaubwürdig zeigen.",
               imageSrc: "https://img.b2bpic.net/free-photo/bike-shop-with-shop-assistant_23-2148138568.jpg",
               imageAlt: "Bike shop with shop assistant",
               cta: {
@@ -55,9 +55,9 @@ export default function HomePage() {
               }
             },
             {
-              label: "Anzeigen",
-              title: "Gezielte Social Ads",
-              description: "Wir schalten präzise Werbekampagnen auf Instagram und Facebook, um Kunden und Fachkräfte in Ihrer Region zu erreichen.",
+              label: "Video- und Fotoproduktion",
+              title: "Content, der nach deinem Betrieb aussieht.",
+              description: "Professionelle Aufnahmen deiner Mitarbeiter, Projekte, Arbeitsabläufe und Leistungen – statt austauschbarer Stockbilder.",
               imageSrc: "https://img.b2bpic.net/free-photo/male-general-manager-looking-mockup-screen-solving-tasks_482257-119557.jpg",
               imageAlt: "Male general manager looking at mockup screen and solving tasks",
               cta: {
@@ -66,9 +66,9 @@ export default function HomePage() {
               }
             },
             {
-              label: "Strategie",
-              title: "Starke Strategie",
-              description: "Wir entwickeln ein stimmiges Konzept, das Ihre Stärken betont und die passenden Aufträge gezielt anzieht.",
+              label: "Texte und Redaktionsplanung",
+              title: "Nicht einfach posten. Mit Konzept kommunizieren.",
+              description: "Wir planen passende Themen, formulieren die Beiträge und koordinieren die Veröffentlichung.",
               imageSrc: "https://img.b2bpic.net/free-photo/business-people-checking-appointment-personal-organizer-schedule_53876-132742.jpg",
               imageAlt: "Business people checking appointment on personal organizer schedule",
               cta: {
@@ -77,9 +77,9 @@ export default function HomePage() {
               }
             },
             {
-              label: "Wachstum",
-              title: "Messbare Erfolge",
-              description: "Kontinuierliche Auswertung und Optimierung sichern Ihnen messbaren Erfolg bei der Vergrößerung Ihres Teams.",
+              label: "Facebook und Instagram",
+              title: "Dein Betrieb bleibt professionell präsent.",
+              description: "Wir übernehmen die redaktionelle Betreuung deiner Social-Media-Kanäle und sorgen für eine strukturierte Umsetzung der vereinbarten Inhalte.",
               imageSrc: "https://img.b2bpic.net/free-photo/business-concept-with-graphic-holography_23-2149160928.jpg",
               imageAlt: "Business concept with graphic holography",
               cta: {
