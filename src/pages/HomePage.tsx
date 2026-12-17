@@ -47,7 +47,7 @@ export default function HomePage() {
               label: "Stelle uns deine unverbindliche Anfrage",
               title: "Kennenlernen & Strategie",
               description: "Wir lernen deinen Betrieb, deine Leistungen, Mitarbeiter und Ziele kennen und definieren passende Contentthemen.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/89b9a9ea-351b-4032-8348-92fd6ed539dc/content.webp?_wi=2",
+              imageSrc: "https://images.pexels.com/photos/3379937/pexels-photo-3379937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3379937",
               imageAlt: "Monatlicher Medientag vor Ort im Handwerksbetrieb",
               cta: {
                 text: "Kostenlose Anfrage stellen",
@@ -58,7 +58,7 @@ export default function HomePage() {
               label: "Video- und Fotoproduktion",
               title: "Monatlicher Medientag",
               description: "Unsere Videografen kommen zu dir und produzieren echte Aufnahmen aus deinem Arbeitsalltag.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/7882a696-32d3-426c-83a1-e3905b64cbbf/werk-reel-01.webp?_wi=2",
+              imageSrc: "https://images.pexels.com/photos/3379937/pexels-photo-3379937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3379937",
               imageAlt: "Foto und Videoproduktion vor Ort auf der Baustelle",
               cta: {
                 text: "Kostenlose Anfrage stellen",
@@ -69,7 +69,7 @@ export default function HomePage() {
               label: "Reels, Beiträge und Karussells",
               title: "Produktion",
               description: "Unser Team erstellt aus dem Material professionelle Reels, Bilder, Beiträge und Karussells.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/d32ef3fa-b6be-41b0-9dac-b1de45aaa1e1/werk-reel-02.webp?_wi=2",
+              imageSrc: "https://images.pexels.com/photos/11553189/pexels-photo-11553189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=11553189",
               imageAlt: "High-End Social Media Reels und Karussells",
               cta: {
                 text: "Kostenlose Anfrage stellen",
@@ -80,7 +80,7 @@ export default function HomePage() {
               label: "Texte und Redaktionsplanung",
               title: "Planung & Veröffentlichung",
               description: "Wir koordinieren die Inhalte und kümmern uns um die vereinbarte Veröffentlichung auf deinen Kanälen.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/1de86e79-2c90-4c2d-93cc-85949aa6b07f/werk-reel-04.webp?_wi=2",
+              imageSrc: "https://images.pexels.com/photos/41550563/pexels-photo-41550563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=41550563",
               imageAlt: "Strukturierte Redaktionsplanung und Texterstellung",
               cta: {
                 text: "Kostenlose Anfrage stellen",
@@ -91,7 +91,7 @@ export default function HomePage() {
               label: "Facebook und Instagram",
               title: "Laufende Betreuung",
               description: "Wir stimmen uns mit dir ab und entwickeln die Inhalte entlang deiner Ziele und Erfahrungen weiter.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/00efbc80-e6f5-43e0-892e-3412d74e49b2/werk-reel-05.webp?_wi=2",
+              imageSrc: "https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=16229745",
               imageAlt: "Professioneller Auftritt auf Facebook und Instagram",
               cta: {
                 text: "Kostenlose Anfrage stellen",
@@ -102,7 +102,7 @@ export default function HomePage() {
               label: "Google-Unternehmensprofil",
               title: "Auch bei Google professionell auftreten.",
               description: "Wir optimieren und pflegen im Komplettpaket dein Google-Unternehmensprofil, damit Informationen und Unternehmensdarstellung aktuell, vollständig und überzeugend sind.",
-              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/dc392441-65c0-4c89-887e-e77b4d9f9039/werk-reel-06.webp?_wi=2",
+              imageSrc: "https://images.pexels.com/photos/15406292/pexels-photo-15406292.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=15406292",
               imageAlt: "Optimiertes Google Unternehmensprofil",
               cta: {
                 text: "Kostenlose Anfrage stellen",
