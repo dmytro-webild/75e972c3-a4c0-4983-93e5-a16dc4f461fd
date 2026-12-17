@@ -41,60 +41,60 @@ export default function HomePage() {
         <FeaturesExpandCards
           label="VON DER ERSTEN IDEE BIS ZUM FERTIGEN BEITRAG"
           title="Ein Komplettpaket. Alles, was dein Social Media professionell macht."
-          description="Wir übernehmen die operative Umsetzung – abgestimmt auf deinen Betrieb."
+          description="Ein klarer Ablauf. Weniger Aufwand für dich. "
           items={[
             {
-              label: "Monatliche Medientage",
-              title: "Wir kommen zu dir. Nicht nur in deinen E-Mail-Posteingang.",
-              description: "Unsere Videografen kommen regelmäßig direkt in deinen Betrieb, auf die Baustelle oder zu deinen Projekten. So entstehen echte Inhalte, die dein Unternehmen glaubwürdig zeigen.",
+              label: "Stelle uns deine unverbindliche Anfrage",
+              title: "Kennenlernen & Strategie",
+              description: "Wir lernen deinen Betrieb, deine Leistungen, Mitarbeiter und Ziele kennen und definieren passende Contentthemen.",
               imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/89b9a9ea-351b-4032-8348-92fd6ed539dc/content.webp?_wi=2",
               imageAlt: "Monatlicher Medientag vor Ort im Handwerksbetrieb",
               cta: {
-                text: "Mehr erfahren",
+                text: "Kostenlose Anfrage stellen",
                 href: "#contact"
               }
             },
             {
               label: "Video- und Fotoproduktion",
-              title: "Content, der nach deinem Betrieb aussieht.",
-              description: "Professionelle Aufnahmen deiner Mitarbeiter, Projekte, Arbeitsabläufe und Leistungen – statt austauschbarer Stockbilder.",
+              title: "Monatlicher Medientag",
+              description: "Unsere Videografen kommen zu dir und produzieren echte Aufnahmen aus deinem Arbeitsalltag.",
               imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/7882a696-32d3-426c-83a1-e3905b64cbbf/werk-reel-01.webp?_wi=2",
               imageAlt: "Foto und Videoproduktion vor Ort auf der Baustelle",
               cta: {
-                text: "Mehr erfahren",
+                text: "Kostenlose Anfrage stellen",
                 href: "#contact"
               }
             },
             {
               label: "Reels, Beiträge und Karussells",
-              title: "Aus Aufnahmen werden hochwertige Inhalte.",
-              description: "Wir schneiden Kurzvideos, bearbeiten Fotos, gestalten Beiträge und erstellen Karussells, die deine Arbeit professionell präsentieren.",
+              title: "Produktion",
+              description: "Unser Team erstellt aus dem Material professionelle Reels, Bilder, Beiträge und Karussells.",
               imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/d32ef3fa-b6be-41b0-9dac-b1de45aaa1e1/werk-reel-02.webp?_wi=2",
               imageAlt: "High-End Social Media Reels und Karussells",
               cta: {
-                text: "Mehr erfahren",
+                text: "Kostenlose Anfrage stellen",
                 href: "#contact"
               }
             },
             {
               label: "Texte und Redaktionsplanung",
-              title: "Nicht einfach posten. Mit Konzept kommunizieren.",
-              description: "Wir planen passende Themen, formulieren die Beiträge und koordinieren die Veröffentlichung.",
+              title: "Planung & Veröffentlichung",
+              description: "Wir koordinieren die Inhalte und kümmern uns um die vereinbarte Veröffentlichung auf deinen Kanälen.",
               imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/1de86e79-2c90-4c2d-93cc-85949aa6b07f/werk-reel-04.webp?_wi=2",
               imageAlt: "Strukturierte Redaktionsplanung und Texterstellung",
               cta: {
-                text: "Mehr erfahren",
+                text: "Kostenlose Anfrage stellen",
                 href: "#contact"
               }
             },
             {
               label: "Facebook und Instagram",
-              title: "Dein Betrieb bleibt professionell präsent.",
-              description: "Wir übernehmen die redaktionelle Betreuung deiner Social-Media-Kanäle und sorgen für eine strukturierte Umsetzung der vereinbarten Inhalte.",
+              title: "Laufende Betreuung",
+              description: "Wir stimmen uns mit dir ab und entwickeln die Inhalte entlang deiner Ziele und Erfahrungen weiter.",
               imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/00efbc80-e6f5-43e0-892e-3412d74e49b2/werk-reel-05.webp?_wi=2",
               imageAlt: "Professioneller Auftritt auf Facebook und Instagram",
               cta: {
-                text: "Mehr erfahren",
+                text: "Kostenlose Anfrage stellen",
                 href: "#contact"
               }
             },
@@ -105,7 +105,7 @@ export default function HomePage() {
               imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/dc392441-65c0-4c89-887e-e77b4d9f9039/werk-reel-06.webp?_wi=2",
               imageAlt: "Optimiertes Google Unternehmensprofil",
               cta: {
-                text: "Mehr erfahren",
+                text: "Kostenlose Anfrage stellen",
                 href: "#contact"
               }
             }
