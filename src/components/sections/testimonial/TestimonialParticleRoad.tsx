@@ -1,4 +1,6 @@
+import { useState, useRef, useEffect, useCallback } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
@@ -9,72 +11,22 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 export type TestimonialVideo = {
   vimeoId: string;
-  title: string;
+  title?: string;
   subtitle?: string;
   tag?: string;
 };
 
 const DEFAULT_VIDEOS: TestimonialVideo[] = [
-  {
-    vimeoId: "1256122888",
-    title: "Kundenstimme Handwerksbetrieb",
-    subtitle: "Erfahrungen mit unserer Social-Media-Betreuung",
-    tag: "Kundenstimme",
-  },
-  {
-    vimeoId: "1256122880",
-    title: "Fallstudie & Praxis-Einblick",
-    subtitle: "Monatliche Medientage & Veröffentlichung",
-    tag: "Fallstudie",
-  },
-  {
-    vimeoId: "1256122876",
-    title: "Praxisbericht Handwerk",
-    subtitle: "Authentische Videoaufnahmen vor Ort",
-    tag: "Kundenstimme",
-  },
-  {
-    vimeoId: "1256122852",
-    title: "Projekt-Einblick vor Ort",
-    subtitle: "Authentischer Content auf der Baustelle",
-    tag: "Fallstudie",
-  },
-  {
-    vimeoId: "1256122845",
-    title: "Mitarbeiter-Gewinnung & Recruiting",
-    subtitle: "Qualifizierte Bewerber durch Social Media",
-    tag: "Recruiting",
-  },
-  {
-    vimeoId: "1256122782",
-    title: "Kunden-Erfahrungsbericht",
-    subtitle: "Nachhaltiges Wachstum & Markenaufbau",
-    tag: "Kundenstimme",
-  },
-  {
-    vimeoId: "1256122780",
-    title: "Erfolgsstory Handwerk",
-    subtitle: "Sichtbarkeit in der Region steigern",
-    tag: "Erfolgsstory",
-  },
-  {
-    vimeoId: "1256122735",
-    title: "Social Media im Alltag",
-    subtitle: "Professionelle Betreuung & Content-Erstellung",
-    tag: "Fallstudie",
-  },
-  {
-    vimeoId: "1256122737",
-    title: "Unternehmensporträt",
-    subtitle: "Einblick in Team & Arbeitsweise",
-    tag: "Kundenstimme",
-  },
-  {
-    vimeoId: "1256122734",
-    title: "Praxisbeispiel Handwerksleistung",
-    subtitle: "Moderne Präsentation traditionellen Handwerks",
-    tag: "Fallstudie",
-  },
+  { vimeoId: "1256122888" },
+  { vimeoId: "1256122880" },
+  { vimeoId: "1256122876" },
+  { vimeoId: "1256122852" },
+  { vimeoId: "1256122845" },
+  { vimeoId: "1256122782" },
+  { vimeoId: "1256122780" },
+  { vimeoId: "1256122735" },
+  { vimeoId: "1256122737" },
+  { vimeoId: "1256122734" },
 ];
 
 type TestimonialParticleRoadProps = {
@@ -113,10 +65,58 @@ const TestimonialParticleRoad = ({
   const text = quote.trim().replace(/^["“”']+|["“”']+$/g, "");
   const meta = [role, company].filter(Boolean).join(", ");
 
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(true);
+
+  const updateScrollState = useCallback(() => {
+    if (!scrollRef.current) return;
+    const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current;
+    setCanScrollLeft(scrollLeft > 10);
+    setCanScrollRight(scrollLeft + clientWidth < scrollWidth - 10);
+
+    const children = Array.from(scrollRef.current.children) as HTMLElement[];
+    if (children.length > 0) {
+      const firstChild = children[0];
+      const gap = 24;
+      const itemWidth = firstChild.offsetWidth + gap;
+      const index = Math.round(scrollLeft / itemWidth);
+      setCurrentIndex(Math.min(Math.max(index, 0), videos.length - 1));
+    }
+  }, [videos.length]);
+
+  useEffect(() => {
+    updateScrollState();
+    window.addEventListener("resize", updateScrollState);
+    return () => window.removeEventListener("resize", updateScrollState);
+  }, [updateScrollState]);
+
+  const scroll = (direction: "left" | "right") => {
+    if (!scrollRef.current) return;
+    const container = scrollRef.current;
+    const firstChild = container.children[0] as HTMLElement;
+    const cardWidth = firstChild?.offsetWidth || 300;
+    const scrollAmount = (cardWidth + 24) * (direction === "left" ? -1 : 1);
+    container.scrollBy({ left: scrollAmount, behavior: "smooth" });
+  };
+
+  const scrollToIndex = (index: number) => {
+    if (!scrollRef.current) return;
+    const container = scrollRef.current;
+    const firstChild = container.children[0] as HTMLElement;
+    const cardWidth = firstChild?.offsetWidth || 300;
+    const scrollAmount = (cardWidth + 24) * index;
+    container.scrollTo({ left: scrollAmount, behavior: "smooth" });
+  };
+
   return (
-    <section aria-label={ariaLabel ?? videosSectionTitle ?? "Kundenstimmen und Fallstudien"} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
+    <section
+      aria-label={ariaLabel ?? videosSectionTitle ?? "Kundenstimmen und Fallstudien"}
+      className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}
+    >
       <div className="mx-auto w-[var(--container)]">
-        {/* Videos Header & Grid */}
+        {/* Videos Header */}
         <div className="flex flex-col items-center text-center">
           {videosSectionLabel && (
             <div className="flex items-center gap-[0.625rem] mb-[clamp(0.5rem,1vw,0.75rem)]">
@@ -137,51 +137,90 @@ const TestimonialParticleRoad = ({
               {videosSectionDescription}
             </p>
           )}
+        </div>
 
-          {/* Videos Grid */}
-          {videos && videos.length > 0 && (
-            <div className="mt-[clamp(2.5rem,5vw,4rem)] grid w-full grid-cols-1 gap-[var(--gap)] sm:grid-cols-2 lg:grid-cols-3">
+        {/* Videos Carousel */}
+        {videos && videos.length > 0 && (
+          <div className="relative w-full mt-[clamp(2rem,4vw,3.5rem)]">
+            {/* Top Navigation & Counter Controls */}
+            <div className="mb-4 flex items-center justify-between px-2">
+              <div className="font-mono text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                <span className="text-foreground">{String(currentIndex + 1).padStart(2, "0")}</span>
+                <span className="opacity-40"> / </span>
+                <span className="opacity-60">{String(videos.length).padStart(2, "0")}</span>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => scroll("left")}
+                  disabled={!canScrollLeft}
+                  aria-label="Vorheriges Video"
+                  className="inline-flex size-10 items-center justify-center rounded-full border border-border/60 bg-card/90 text-foreground transition-all duration-200 hover:bg-accent hover:text-accent-foreground hover:border-accent disabled:opacity-30 disabled:pointer-events-none shadow-sm cursor-pointer"
+                >
+                  <ChevronLeft className="size-5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scroll("right")}
+                  disabled={!canScrollRight}
+                  aria-label="Nächstes Video"
+                  className="inline-flex size-10 items-center justify-center rounded-full border border-border/60 bg-card/90 text-foreground transition-all duration-200 hover:bg-accent hover:text-accent-foreground hover:border-accent disabled:opacity-30 disabled:pointer-events-none shadow-sm cursor-pointer"
+                >
+                  <ChevronRight className="size-5" />
+                </button>
+              </div>
+            </div>
+
+            {/* Scrollable Track */}
+            <div
+              ref={scrollRef}
+              onScroll={updateScrollState}
+              className="flex w-full gap-6 overflow-x-auto pb-6 pt-2 snap-x snap-mandatory scroll-smooth [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+            >
               {videos.map((video, idx) => (
-                <motion.article
+                <motion.div
                   key={video.vimeoId || idx}
                   initial={reduce ? false : { opacity: 0, y: distance }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-                  transition={{ duration: slow, ease, delay: idx * 0.1 }}
-                  className="kit-card @container flex h-full flex-col p-[clamp(1.25rem,2vw,1.5rem)]"
+                  transition={{ duration: slow, ease, delay: Math.min(idx * 0.05, 0.4) }}
+                  className="w-[260px] sm:w-[290px] md:w-[320px] shrink-0 snap-start"
                 >
-                  <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[calc(var(--radius-card)-0.5rem)] bg-black/90 border border-border/40 shadow-md">
+                  <div className="kit-card relative aspect-[9/16] w-full overflow-hidden rounded-[var(--radius-card)] bg-black/90 border border-border/50 shadow-xl transition-all duration-300 hover:border-accent/50 hover:shadow-2xl">
                     <iframe
                       src={`https://player.vimeo.com/video/${video.vimeoId}?badge=0&autopause=0&player_id=0&app_id=58479`}
                       className="absolute inset-0 size-full border-0"
                       allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
-                      title={video.title}
+                      title={video.title || `Video ${idx + 1}`}
                       allowFullScreen
                     />
                   </div>
-                  <div className="flex min-w-0 flex-col gap-2 pt-4 text-left">
-                    {video.tag && (
-                      <div className="flex">
-                        <span className="inline-flex items-center gap-1.5 rounded-[var(--radius-button)] bg-accent/15 px-2.5 py-0.5 font-mono text-[0.75rem] font-semibold uppercase tracking-[var(--label-tracking)] text-accent-foreground border border-accent/25">
-                          <span aria-hidden="true" className="inline-block size-1.5 rounded-full bg-accent" />
-                          {video.tag}
-                        </span>
-                      </div>
-                    )}
-                    <h3 className="text-[length:var(--text-body-lg)] font-[family:var(--font-heading)] font-[var(--heading-weight)] leading-[1.35] tracking-[-0.01em] text-card-foreground [overflow-wrap:anywhere]">
-                      {video.title}
-                    </h3>
-                    {video.subtitle && (
-                      <p className="text-[length:var(--text-body)] leading-[1.4] tracking-[0.01em] text-muted-foreground [overflow-wrap:anywhere]">
-                        {video.subtitle}
-                      </p>
-                    )}
-                  </div>
-                </motion.article>
+                </motion.div>
               ))}
             </div>
-          )}
-        </div>
+
+            {/* Bottom Pagination Dots */}
+            {videos.length > 1 && (
+              <div className="mt-2 flex items-center justify-center gap-2">
+                {videos.map((_, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    onClick={() => scrollToIndex(idx)}
+                    aria-label={`Gehe zu Video ${idx + 1}`}
+                    className={cn(
+                      "h-2 rounded-full transition-all duration-300 cursor-pointer",
+                      currentIndex === idx
+                        ? "w-8 bg-accent"
+                        : "w-2 bg-muted-foreground/30 hover:bg-muted-foreground/60"
+                    )}
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Founder Quote */}
         <motion.figure
