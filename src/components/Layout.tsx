@@ -19,7 +19,7 @@ export default function Layout() {
               href: "#work"
             },
             {
-              name: "Kundenstimmen",
+              name: "Beispielvideos",
               href: "#testimonial-particle-road-1"
             },
             {
