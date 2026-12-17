@@ -164,6 +164,48 @@ export default function HomePage() {
               title: "Praxisbericht Handwerk",
               subtitle: "Authentische Videoaufnahmen vor Ort",
               tag: "Kundenstimme"
+            },
+            {
+              vimeoId: "1256122852",
+              title: "Projekt-Einblick vor Ort",
+              subtitle: "Authentischer Content auf der Baustelle",
+              tag: "Fallstudie"
+            },
+            {
+              vimeoId: "1256122845",
+              title: "Mitarbeiter-Gewinnung & Recruiting",
+              subtitle: "Qualifizierte Bewerber durch Social Media",
+              tag: "Recruiting"
+            },
+            {
+              vimeoId: "1256122782",
+              title: "Kunden-Erfahrungsbericht",
+              subtitle: "Nachhaltiges Wachstum & Markenaufbau",
+              tag: "Kundenstimme"
+            },
+            {
+              vimeoId: "1256122780",
+              title: "Erfolgsstory Handwerk",
+              subtitle: "Sichtbarkeit in der Region steigern",
+              tag: "Erfolgsstory"
+            },
+            {
+              vimeoId: "1256122735",
+              title: "Social Media im Alltag",
+              subtitle: "Professionelle Betreuung & Content-Erstellung",
+              tag: "Fallstudie"
+            },
+            {
+              vimeoId: "1256122737",
+              title: "Unternehmensporträt",
+              subtitle: "Einblick in Team & Arbeitsweise",
+              tag: "Kundenstimme"
+            },
+            {
+              vimeoId: "1256122734",
+              title: "Praxisbeispiel Handwerksleistung",
+              subtitle: "Moderne Präsentation traditionellen Handwerks",
+              tag: "Fallstudie"
             }
           ]}
           label="PERSÖNLICH. NICHT AUSTAUSCHBAR."
