@@ -46,9 +46,9 @@ type TestimonialParticleRoadProps = {
 };
 
 const TestimonialParticleRoad = ({
-  videosSectionLabel = "KUNDENSTIMMEN & FALLSTUDIEN",
-  videosSectionTitle = "Echte Ergebnisse & Praxisberichte unserer Kunden",
-  videosSectionDescription = "Sieh selbst, wie Handwerksbetriebe mit unserer Social-Media-Betreuung Sichtbarkeit aufbauen und neue Ergebnisse erzielen.",
+  videosSectionLabel = "BEISPIELVIDEOS & SOCIAL MEDIA",
+  videosSectionTitle = "Beispielvideos unserer Social-Media-Arbeit bei Kunden",
+  videosSectionDescription = "Sieh selbst, wie Handwerksbetriebe mit unseren Social-Media-Videos Sichtbarkeit aufbauen und authentisch auftreten.",
   videos = DEFAULT_VIDEOS,
   label = "PERSÖNLICH. NICHT AUSTAUSCHBAR.",
   quote = "Wir wollen Handwerksbetriebe so präsentieren, wie sie es verdient haben: mit echten Mitarbeitern, echten Projekten und einer professionellen Außendarstellung.",
@@ -112,7 +112,7 @@ const TestimonialParticleRoad = ({
 
   return (
     <section
-      aria-label={ariaLabel ?? videosSectionTitle ?? "Kundenstimmen und Fallstudien"}
+      aria-label={ariaLabel ?? videosSectionTitle ?? "Beispielvideos unserer Social-Media-Arbeit"}
       className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}
     >
       <div className="mx-auto w-[var(--container)]">

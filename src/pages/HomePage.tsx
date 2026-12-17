@@ -143,33 +143,33 @@ export default function HomePage() {
 
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
-          videosSectionLabel="KUNDENSTIMMEN & FALLSTUDIEN"
-          videosSectionTitle="Echte Ergebnisse & Praxisberichte unserer Kunden"
-          videosSectionDescription="Sieh selbst, wie Handwerksbetriebe mit unserer Social-Media-Betreuung Sichtbarkeit aufbauen und neue Ergebnisse erzielen."
+          videosSectionLabel="BEISPIELVIDEOS & SOCIAL MEDIA"
+          videosSectionTitle="Beispielvideos unserer Social-Media-Arbeit bei Kunden"
+          videosSectionDescription="Sieh selbst, wie Handwerksbetriebe mit unseren Social-Media-Videos Sichtbarkeit aufbauen und authentisch auftreten."
           videos={[
             {
               vimeoId: "1256122888",
-              title: "Kundenstimme Handwerksbetrieb",
-              subtitle: "Erfahrungen mit unserer Social-Media-Betreuung",
-              tag: "Kundenstimme"
+              title: "Beispielvideo Handwerksbetrieb",
+              subtitle: "Einblicke in unsere Social-Media-Betreuung",
+              tag: "Beispielvideo"
             },
             {
               vimeoId: "1256122880",
               title: "Fallstudie & Praxis-Einblick",
               subtitle: "Monatliche Medientage & Veröffentlichung",
-              tag: "Fallstudie"
+              tag: "Social Media"
             },
             {
               vimeoId: "1256122876",
               title: "Praxisbericht Handwerk",
               subtitle: "Authentische Videoaufnahmen vor Ort",
-              tag: "Kundenstimme"
+              tag: "Beispielvideo"
             },
             {
               vimeoId: "1256122852",
               title: "Projekt-Einblick vor Ort",
               subtitle: "Authentischer Content auf der Baustelle",
-              tag: "Fallstudie"
+              tag: "Social Media"
             },
             {
               vimeoId: "1256122845",
@@ -179,33 +179,33 @@ export default function HomePage() {
             },
             {
               vimeoId: "1256122782",
-              title: "Kunden-Erfahrungsbericht",
+              title: "Social-Media-Video vor Ort",
               subtitle: "Nachhaltiges Wachstum & Markenaufbau",
-              tag: "Kundenstimme"
+              tag: "Beispielvideo"
             },
             {
               vimeoId: "1256122780",
               title: "Erfolgsstory Handwerk",
               subtitle: "Sichtbarkeit in der Region steigern",
-              tag: "Erfolgsstory"
+              tag: "Social Media"
             },
             {
               vimeoId: "1256122735",
               title: "Social Media im Alltag",
               subtitle: "Professionelle Betreuung & Content-Erstellung",
-              tag: "Fallstudie"
+              tag: "Social Media"
             },
             {
               vimeoId: "1256122737",
-              title: "Unternehmensporträt",
+              title: "Unternehmensporträt Video",
               subtitle: "Einblick in Team & Arbeitsweise",
-              tag: "Kundenstimme"
+              tag: "Beispielvideo"
             },
             {
               vimeoId: "1256122734",
               title: "Praxisbeispiel Handwerksleistung",
               subtitle: "Moderne Präsentation traditionellen Handwerks",
-              tag: "Fallstudie"
+              tag: "Social Media"
             }
           ]}
           label="PERSÖNLICH. NICHT AUSTAUSCHBAR."
