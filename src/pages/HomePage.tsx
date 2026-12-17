@@ -17,20 +17,20 @@ export default function HomePage() {
       />
 
       <LoaderNotchSplit
-        brand="SocialBoost Agency"
+        brand="Marketing Werk"
       />
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Social Media Marketing aus Delmenhorst"
-          title="Dein Handwerk ist professionell.Dein Social Media sollte es auch sein."
-          description="Du lieferst jeden Tag gute Arbeit. Wir sorgen dafür, dass man sie auch online sieht. Mit monatlichen Medientagen, eigenen Videografen und professionellem Social-Media-Management – von der Aufnahme bis zur Veröffentlichung."
+          label="SOCIAL-MEDIA-BETREUUNG FÜR HANDWERKSBETRIEBE"
+          title="Deine Arbeit ist Premium. Warum sieht dein Social Media nicht so aus?"
+          description="Wir übernehmen das. Zeig potenziellen Kunden und Bewerbern, was wirklich in deinem Betrieb steckt – mit professionellen Aufnahmen, hochwertigen Reels und einem einheitlichen Außenauftritt."
           primaryButton={{
-            text: "Erstgespräch buchen",
+            text: "Meinen Auftritt verbessern",
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Leistungen sehen",
+            text: "Leistungen ansehen",
             href: "#platform"
           }}
           introDelay={2.1}
@@ -39,16 +39,16 @@ export default function HomePage() {
 
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
-          label="Vollständige Betreuung"
-          title=" Ein Komplettpaket. Alles, was dein Social Media professionell macht."
-          description="Von der ersten Idee bis zum fertigen Beitrag. Wir übernehmen die operative Umsetzung – abgestimmt auf deinen Betrieb."
+          label="VON DER ERSTEN IDEE BIS ZUM FERTIGEN BEITRAG"
+          title="Ein Komplettpaket. Alles, was dein Social Media professionell macht."
+          description="Wir übernehmen die operative Umsetzung – abgestimmt auf deinen Betrieb."
           items={[
             {
               label: "Monatliche Medientage",
               title: "Wir kommen zu dir. Nicht nur in deinen E-Mail-Posteingang.",
               description: "Unsere Videografen kommen regelmäßig direkt in deinen Betrieb, auf die Baustelle oder zu deinen Projekten. So entstehen echte Inhalte, die dein Unternehmen glaubwürdig zeigen.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bike-shop-with-shop-assistant_23-2148138568.jpg",
-              imageAlt: "Bike shop with shop assistant",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/89b9a9ea-351b-4032-8348-92fd6ed539dc/content.webp",
+              imageAlt: "Monatlicher Medientag vor Ort im Handwerksbetrieb",
               cta: {
                 text: "Mehr erfahren",
                 href: "#contact"
@@ -58,8 +58,19 @@ export default function HomePage() {
               label: "Video- und Fotoproduktion",
               title: "Content, der nach deinem Betrieb aussieht.",
               description: "Professionelle Aufnahmen deiner Mitarbeiter, Projekte, Arbeitsabläufe und Leistungen – statt austauschbarer Stockbilder.",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-general-manager-looking-mockup-screen-solving-tasks_482257-119557.jpg",
-              imageAlt: "Male general manager looking at mockup screen and solving tasks",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/7882a696-32d3-426c-83a1-e3905b64cbbf/werk-reel-01.webp",
+              imageAlt: "Foto und Videoproduktion vor Ort auf der Baustelle",
+              cta: {
+                text: "Mehr erfahren",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Reels, Beiträge und Karussells",
+              title: "Aus Aufnahmen werden hochwertige Inhalte.",
+              description: "Wir schneiden Kurzvideos, bearbeiten Fotos, gestalten Beiträge und erstellen Karussells, die deine Arbeit professionell präsentieren.",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/d32ef3fa-b6be-41b0-9dac-b1de45aaa1e1/werk-reel-02.webp",
+              imageAlt: "High-End Social Media Reels und Karussells",
               cta: {
                 text: "Mehr erfahren",
                 href: "#contact"
@@ -69,8 +80,8 @@ export default function HomePage() {
               label: "Texte und Redaktionsplanung",
               title: "Nicht einfach posten. Mit Konzept kommunizieren.",
               description: "Wir planen passende Themen, formulieren die Beiträge und koordinieren die Veröffentlichung.",
-              imageSrc: "https://img.b2bpic.net/free-photo/business-people-checking-appointment-personal-organizer-schedule_53876-132742.jpg",
-              imageAlt: "Business people checking appointment on personal organizer schedule",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/1de86e79-2c90-4c2d-93cc-85949aa6b07f/werk-reel-04.webp",
+              imageAlt: "Strukturierte Redaktionsplanung und Texterstellung",
               cta: {
                 text: "Mehr erfahren",
                 href: "#contact"
@@ -80,8 +91,19 @@ export default function HomePage() {
               label: "Facebook und Instagram",
               title: "Dein Betrieb bleibt professionell präsent.",
               description: "Wir übernehmen die redaktionelle Betreuung deiner Social-Media-Kanäle und sorgen für eine strukturierte Umsetzung der vereinbarten Inhalte.",
-              imageSrc: "https://img.b2bpic.net/free-photo/business-concept-with-graphic-holography_23-2149160928.jpg",
-              imageAlt: "Business concept with graphic holography",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/00efbc80-e6f5-43e0-892e-3412d74e49b2/werk-reel-05.webp",
+              imageAlt: "Professioneller Auftritt auf Facebook und Instagram",
+              cta: {
+                text: "Mehr erfahren",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Google-Unternehmensprofil",
+              title: "Auch bei Google professionell auftreten.",
+              description: "Wir optimieren und pflegen im Komplettpaket dein Google-Unternehmensprofil, damit Informationen und Unternehmensdarstellung aktuell, vollständig und überzeugend sind.",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/dc392441-65c0-4c89-887e-e77b4d9f9039/werk-reel-06.webp",
+              imageAlt: "Optimiertes Google Unternehmensprofil",
               cta: {
                 text: "Mehr erfahren",
                 href: "#contact"
@@ -93,30 +115,27 @@ export default function HomePage() {
 
       <div id="work" data-webild-section="GalleryParticleYard" data-webild-section-id="GalleryParticleYard-1" data-section="work">
         <GalleryParticleYard
-          label="Messbare Erfolge"
-          title="Ihr Vorsprung durch Sichtbarkeit"
-          description="Was wir für Ihr Handwerksunternehmen leisten, um den Unterschied zum Wettbewerb zu machen."
+          label="KEINE ONE-MAN-SHOW"
+          title="Ein eingespieltes Team für deinen Auftritt."
+          description="Marketing von Menschen, die das Handwerk verstehen. Hinter deiner Betreuung steht ein festangestelltes Team mit unterschiedlichen Kompetenzen."
           items={[
             {
-              value: 350,
-              prefix: "+",
-              suffix: "%",
-              label: "Mehr Anfragen"
+              value: 3,
+              label: "Festangestellte Videografen für Foto- & Videoaufnahmen"
             },
             {
-              value: 45,
-              prefix: "+",
-              label: "Gewonnene Fachkräfte"
+              value: 2,
+              label: "Festangestellte Social-Media-Manager für Strategie & Texting"
+            },
+            {
+              value: 1,
+              suffix: "×",
+              label: "Medientag jeden Monat direkt bei dir vor Ort"
             },
             {
               value: 100,
               suffix: "%",
-              label: "Regionale Reichweite"
-            },
-            {
-              value: 14,
-              suffix: " Tage",
-              label: "Bis zum Kampagnenstart"
+              label: "Spezialisiert auf die Anforderungen von Handwerksbetrieben"
             }
           ]}
         />
@@ -124,72 +143,65 @@ export default function HomePage() {
 
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
-          label="Erfolgsgeschichte"
-          quote="Die qualifizierten Anfragen und Bewerbungen haben sich in nur drei Monaten verdoppelt."
-          name="Stefan Schneider"
+          label="PERSÖNLICH. NICHT AUSTAUSCHBAR."
+          quote="Wir wollen Handwerksbetriebe so präsentieren, wie sie es verdient haben: mit echten Mitarbeitern, echten Projekten und einer professionellen Außendarstellung."
+          name="Abdullah Keser"
           role="Geschäftsführer"
-          company="Schneider SHK Technik"
-          avatarSrc="https://img.b2bpic.net/free-photo/portrait-young-professional-worker-with-computer-workshop_342744-831.jpg"
+          company="Marketing Werk GmbH"
+          avatarSrc="https://werk-that-works.lovable.app/__l5e/assets-v1/f7b29f25-4651-4bfc-a691-0267eeb6a7a3/team5.webp"
+          avatarAlt="Abdullah Keser - Geschäftsführer Marketing Werk GmbH"
         />
       </div>
 
       <div id="pricing" data-webild-section="PricingTierCards" data-webild-section-id="PricingTierCards-1" data-section="pricing" data-gallery>
         <PricingTierCards
-          title="Passende Lösungen für jede Betriebsgröße"
+          title="Mehr als Präsenz. Social Media, das Ergebnisse liefert."
           items={[
             {
-              label: "Starter",
-              title: "Starter Paket",
-              description: "Ideal für erste Schritte im Bereich Employer Branding und Reichweite.",
-              price: "1.490 €",
-              period: "pro Monat",
+              label: "Vertrauen",
+              title: "Echter Einblick für deine Kunden",
+              description: "Interessenten bekommen einen realistischen Einblick in deine Arbeit und lernen dein Unternehmen bereits vor der Kontaktaufnahme kennen.",
               features: [
-                "1x Content-Tag pro Monat",
-                "Anzeigenmanagement",
-                "Monatliches Reporting"
+                "Echte Baustellen- und Werkstatt-Einblicke",
+                "Mitarbeiter und Projekte im Fokus",
+                "Glaubwürdige Außendarstellung ohne Stockfotos"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/people-hangout-together-coffee-shop_53876-13958.jpg",
-              imageAlt: "People hangout together at coffee shop",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/4dc7dc15-476f-4f56-af2f-fb7f0c51d06b/pain-unanswered.webp",
+              imageAlt: "Authentische Einblicke in Handwerksprojekte",
               cta: {
-                text: "Anfragen",
+                text: "Jetzt anfragen",
                 href: "#contact"
               }
             },
             {
-              label: "Wachstum",
-              title: "Wachstum Paket",
-              description: "Das Rundum-sorglos-Paket für professionelle Auftragsakquise und stetiges Branding.",
-              price: "2.890 €",
-              period: "pro Monat",
+              label: "Sichtbarkeit",
+              title: "Regionale Präsenz in deiner Umgebung",
+              description: "Regelmäßige, hochwertige Inhalte helfen dir, deinen Betrieb auf allen relevanten digitalen Plattformen dauerhaft präsent zu halten.",
               features: [
-                "3x Content-Tage pro Monat",
-                "Performance-Ads",
-                "Social Recruiting inkl.",
-                "Direkter Ansprechpartner"
+                "Planmäßige Redaktionsplanung",
+                "Betreuung von Instagram & Facebook",
+                "Pflege des Google-Unternehmensprofils"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-camera-with-man-talking-recording-himself-vlog-working-from-home-young-content-creator_1268-17415.jpg",
-              imageAlt: "Close up of camera with man talking and recording himself in a vlog. Working from home. Young content creator",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/6231e7ad-e5eb-4c2b-b6aa-7eb972ab2dd8/pain-sidelined.webp",
+              imageAlt: "Regionale Online-Präsenz für Handwerksbetriebe",
               cta: {
-                text: "Anfragen",
+                text: "Jetzt anfragen",
                 href: "#contact"
               }
             },
             {
-              label: "Skalierung",
-              title: "Skalierung Paket",
-              description: "Die volle Kraft für angehende Marktführer und große Handwerksbetriebe.",
-              price: "4.490 €",
-              period: "pro Monat",
+              label: "Arbeitgebermarke",
+              title: "Gewinne qualifizierte Mitarbeiter",
+              description: "Potenzielle Mitarbeiter sehen, wie ihr arbeitet, wer zum Team gehört und was deinen Betrieb als guten Arbeitgeber ausmacht.",
               features: [
-                "Wöchentliche Content-Produktion",
-                "Umfassendes Ad-Budget Management",
-                "Employer & Sales Funnels",
-                "Exklusive Strategie-Calls"
+                "Gezieltes Employer Branding",
+                "Moderne Videoclips aus dem Alltag",
+                "Einblick in Unternehmenskultur & Team"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/financial-application-ui-pc-screen-showing-company-revenue_482257-119232.jpg",
-              imageAlt: "Financial application UI on PC screen showing company revenue",
+              imageSrc: "https://werk-that-works.lovable.app/__l5e/assets-v1/02a714c0-7e2d-4da8-bf92-9a667599416d/pain-no-strategy.webp",
+              imageAlt: "Mitarbeitergewinnung und Employer Branding im Handwerk",
               cta: {
-                text: "Anfragen",
+                text: "Jetzt anfragen",
                 href: "#contact"
               }
             }
@@ -199,31 +211,43 @@ export default function HomePage() {
 
       <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
         <FaqLimeAccordion
-          label="Fragen?"
-          title="Häufige Fragen"
-          description="Alles über die Zusammenarbeit bei Content-Produktion und Social Media."
-          contactLabel="Noch unschlüssig?"
-          contactTitle="Sprechen Sie direkt mit unseren Social-Media-Experten."
+          label="GUT ZU WISSEN"
+          title="Noch Fragen? Lass uns Klartext reden."
+          description="Eine gute Zusammenarbeit beginnt mit klaren Erwartungen. Hier findest du Antworten auf die häufigsten Fragen."
+          contactLabel="Lieber persönlich sprechen?"
+          contactTitle="Ruf uns gerne an unter +49 15679 400 850 oder erstelle deine Anfrage."
           contactButton={{
-            text: "Jetzt anfragen",
+            text: "Kostenlosen Check anfragen",
             href: "#contact"
           }}
           items={[
             {
-              title: "Wie viel Zeit muss mein Betrieb investieren?",
-              description: "Der Zeitaufwand ist minimal. Wir planen feste Drehtage vor Ort und benötigen lediglich 1 bis 2 Stunden Ihrer Zeit pro Monat."
+              title: "Wie viel Zeit muss mein Betrieb selbst investieren?",
+              description: "Der Zeitaufwand für dich ist minimal. Nach der Erstabstimmung kommen unsere Videografen einmal im Monat zu dir. Du musst dich weder um Videoaufnahmen noch um Schnitt oder Postings kümmern."
             },
             {
-              title: "Wann sind erste Ergebnisse bei Anfragen sichtbar?",
-              description: "Erste Effekte bei der Generierung von Kundenanfragen und Fachkräften sind meist bereits nach 4 bis 6 Wochen spürbar."
+              title: "Muss ich die Videos selbst aufnehmen?",
+              description: "Nein. Unsere festangestellten Videografen begleiten dich und dein Team vor Ort auf der Baustelle oder im Betrieb. Wir leiten euch entspannt an, damit alles authentisch wirkt."
             },
             {
-              title: "Gibt es bei Ihnen langfristige Vertragslaufzeiten?",
-              description: "Wir arbeiten mit flexiblen Laufzeiten. Wir sind von unserer Content-Qualität überzeugt und setzen auf eine transparente Partnerschaft."
+              title: "Was kostet die Social-Media-Betreuung?",
+              description: "Alle Leistungen werden individuell im persönlichen Erstgespräch auf den Bedarf deines Betriebs abgestimmt. Konkrete Contentmengen und Konditionen ergeben sich aus dem vereinbarten Angebot."
             },
             {
-              title: "Übernehmen Sie auch die Schaltung von Anzeigen?",
-              description: "Ja, wir kombinieren hochwertige Videoproduktion mit zielgerichteten Ads auf Instagram, Facebook und TikTok für qualifizierte Anfragen."
+              title: "Betreut ihr auch unser Google-Unternehmensprofil?",
+              description: "Ja, im Komplettpaket optimieren und pflegen wir auch dein Google-Unternehmensprofil, damit Kundenseite und Unternehmensdarstellung stets aktuell und vollständig sind."
+            },
+            {
+              title: "Was passiert, wenn ich bereits einen Freelancer habe?",
+              description: "Ein eingespieltes Team bietet zusätzliche Strukturen, Kapazitäten und Vertretungen. Wir ergänzen oder übernehmen bestehende Abläufe nahtlos, ohne dass Content liegenbleibt."
+            },
+            {
+              title: "Ist die Betreuung auch für kleinere Betriebe geeignet?",
+              description: "Ja, egal ob 5 oder 50 Mitarbeiter – wir passen das Betreuungskonzept exakt an deine Betriebsgröße, deine Ziele und das vorhandene Budget an."
+            },
+            {
+              title: "Sind Werbeanzeigen im Betreuungspaket enthalten?",
+              description: "Organischer Content und die kontinuierliche Kanalbetreuung sind die Basis. Gezielte Werbekampagnen und Recruiting-Schaltungen bieten wir bei Bedarf separat an."
             }
           ]}
         />
@@ -231,41 +255,46 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
         <ContactDarkFormCardTerminal
-          label="Bereit für Wachstum?"
-          title="Erstgespräch jetzt vereinbaren"
-          description="Vereinbaren Sie Ihr Erstgespräch und lassen Sie uns Ihr volles Potenzial ausschöpfen."
-          itemsTitle="Nächste Schritte"
+          label="DEIN KOSTENLOSER SOCIAL-MEDIA-CHECK"
+          title="Du machst bereits Social Media? Lass uns anschauen, was noch möglich ist."
+          description="Wir werfen gemeinsam einen Blick auf deinen aktuellen Auftritt, sprechen über deine Herausforderungen und zeigen dir, wie eine professionelle Betreuung für deinen Handwerksbetrieb aussehen könnte."
+          itemsTitle="Was dich erwartet:"
           items={[
-            "Wir analysieren Ihren aktuellen Social-Media-Auftritt",
-            "Kurzes Strategiegespräch zu Ihren Zielen",
-            "Maßgeschneiderter Fahrplan für mehr Anfragen"
+            "Persönliche Ersteinschätzung deines aktuellen Auftritts",
+            "Austausch über deine Herausforderungen und Ziele",
+            "Erste Ansatzpunkte für deine Contentstrategie",
+            "Einschätzung, ob wir als Betreuungspartner passen"
           ]}
-          note="100% unverbindlich und kostenfrei"
+          note="Unverbindlich · Persönlich · Ohne Kaufverpflichtung"
           topics={[
-            "Mitarbeitergewinnung",
-            "Neukundengewinnung",
-            "Content-Produktion",
-            "Social Media Ads"
+            "SHK / Heizung / Sanitär",
+            "Elektro & Gebäudetechnik",
+            "Dach / Zimmerei",
+            "Photovoltaik & Solar",
+            "Maler / Fliesen / Ausbau",
+            "Metallbau & Fertigung",
+            "Kfz & Nutzkraftfahrzeuge",
+            "Anderes Handwerk"
           ]}
-          submitText="Gespräch anfragen"
+          submitText="Kostenlosen Social-Media-Check anfragen"
           labels={{
             name: "Vollständiger Name",
             role: "Position im Betrieb",
             phone: "Telefonnummer",
             email: "E-Mail-Adresse",
-            company: "Firmenname",
-            topic: "Ihr Hauptanliegen"
+            company: "Name des Handwerksbetriebs",
+            topic: "In welcher Branche ist dein Betrieb tätig?"
           }}
-          successText="Vielen Dank! Wir melden uns innerhalb von 24 Stunden persönlich bei Ihnen."
+          successText="Vielen Dank! Wir haben deine Angaben erhalten und melden uns innerhalb von 24 Stunden persönlich bei dir."
           sendingText="Wird gesendet..."
           errorText="Fehler beim Senden. Bitte erneut versuchen."
           placeholders={{
-            name: "",
-            role: "",
-            phone: "",
+            name: "Max Mustermann",
+            role: "Geschäftsführer / Inhaber",
+            phone: "+49 15679 400 850",
             email: "",
-            company: "",
-            topic: ""
+            company: "Mustermann Handwerk GmbH",
+            topic: "Bitte wählen Sie Ihr Gewerk..."
           }}
         />
       </div>

@@ -7,18 +7,19 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="lime" data-card="filled" data-pattern="grid">
       <header data-webild-section="Header">
         <NavbarGlassPlate
-          brand="SocialBoost"
+          brand="Marketing Werk"
+          logoSrc="https://werk-that-works.lovable.app/__l5e/assets-v1/640e05ef-d0e8-428c-bd5d-e0dd7586dc9a/marketing-werk-logo.png"
           navItems={[
             {
               name: "Leistungen",
               href: "#platform"
             },
             {
-              name: "Ergebnisse",
+              name: "So arbeiten wir",
               href: "#work"
             },
             {
-              name: "Preise",
+              name: "Mehr als Präsenz",
               href: "#pricing"
             },
             {
@@ -27,12 +28,12 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Erstgespräch buchen",
+            text: "Social-Media-Check",
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Pakete ansehen",
-            href: "#pricing"
+            text: "+49 15679 400 850",
+            href: "tel:+4915679400850"
           }}
         />
       </header>
@@ -41,39 +42,48 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
-          brand="SocialBoost Agency"
-          note="Social Media Marketing & Content-Produktion für Handwerk & Mittelstand. Planbar mehr Aufträge und qualifizierte Fachkräfte."
+          brand="Marketing Werk GmbH"
+          logoSrc="https://werk-that-works.lovable.app/__l5e/assets-v1/640e05ef-d0e8-428c-bd5d-e0dd7586dc9a/marketing-werk-logo.png"
+          note="Social-Media-Betreuung speziell für Handwerksbetriebe. Echte Inhalte, eigene Videografen und planbar mehr digitale Sichtbarkeit."
           columns={[
             {
               title: "Leistungen",
               links: [
                 {
-                  text: "Employer Branding",
+                  text: "Monatliche Medientage",
                   href: "#platform"
                 },
                 {
-                  text: "Auftragsakquise",
-                  href: "#work"
+                  text: "Video- & Fotoproduktion",
+                  href: "#platform"
                 },
                 {
-                  text: "Pakete & Preise",
-                  href: "#pricing"
+                  text: "Redaktionsplanung & Content",
+                  href: "#platform"
+                },
+                {
+                  text: "Google-Unternehmensprofil",
+                  href: "#platform"
                 }
               ]
             },
             {
-              title: "Agentur",
+              title: "Marketing Werk",
               links: [
                 {
                   text: "Über uns",
                   href: "#home"
                 },
                 {
-                  text: "Kundenstimmen",
+                  text: "Unser Team",
+                  href: "#work"
+                },
+                {
+                  text: "Gründer-Statement",
                   href: "#testimonial-particle-road-1"
                 },
                 {
-                  text: "Erstgespräch buchen",
+                  text: "Kostenloser Check",
                   href: "#contact"
                 }
               ]
@@ -81,16 +91,16 @@ export default function Layout() {
           ]}
           socials={[
             {
-              text: "LinkedIn",
-              href: "#"
+              text: "Instagram",
+              href: "https://instagram.com"
             },
             {
-              text: "Instagram",
-              href: "#"
+              text: "Facebook",
+              href: "https://facebook.com"
             }
           ]}
-          copyright="© 2026 SocialBoost Agency. Alle Rechte vorbehalten."
-          legal="Impressum, Datenschutz, AGB"
+          copyright="© 2026 Marketing Werk GmbH · Wissmannstr. 58 · 27755 Delmenhorst"
+          legal="Impressum · Datenschutz · Cookie-Einstellungen"
         />
       </footer>
     </div>
