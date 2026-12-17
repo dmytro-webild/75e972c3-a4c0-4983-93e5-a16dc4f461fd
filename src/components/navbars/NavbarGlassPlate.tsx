@@ -37,7 +37,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
         <div className="flex w-full max-w-[58.75rem] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] rounded-[var(--radius)] bg-deep/30 p-[0.5rem] pl-[1rem] text-deep-foreground backdrop-blur-[30px] lg:p-[1.125rem]">
           <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.5rem]">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.6rem] w-auto max-w-[9rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2.25rem] sm:h-[2.75rem] w-auto max-w-[11rem] sm:max-w-[14rem] object-contain" />
             ) : (
               <p className="truncate text-[length:var(--text-body-lg)] font-medium leading-none tracking-[-0.03em] pb-[0.2em] -mb-[0.2em]">{brand}</p>
             )}
