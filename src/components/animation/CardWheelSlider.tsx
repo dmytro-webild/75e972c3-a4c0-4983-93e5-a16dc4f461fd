@@ -346,9 +346,9 @@ const CardWheelSlider = ({
               className={cn("flex-none origin-[50%_475%] md:origin-[50%_375%] will-change-transform", index === 0 ? "relative" : "absolute")}
             >
               {renderItem ? (
-                <div className="rounded-[var(--radius-card)] overflow-hidden">{renderItem(index % count)}</div>
+                <div className="rounded-[var(--radius-card)] overflow-hidden min-w-0">{renderItem(index % count)}</div>
               ) : (
-                <div className="flex w-64 md:w-80 flex-col gap-3 xl:gap-4 p-4 card rounded-[var(--radius-card)] bg-[color-mix(in_srgb,var(--deep-foreground)_8%,var(--deep))] border border-deep-foreground/15 text-deep-foreground shadow-2xl backdrop-blur-md">
+                <div className="flex w-76 sm:w-88 md:w-96 max-w-[calc(100vw-2.5rem)] flex-col gap-3 xl:gap-4 p-4 md:p-5 card rounded-[var(--radius-card)] bg-[color-mix(in_srgb,var(--deep-foreground)_8%,var(--deep))] border border-deep-foreground/15 text-deep-foreground shadow-2xl backdrop-blur-md min-w-0 overflow-hidden">
                   <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-image)] bg-black/20">
                     {item.videoSrc ? (
                       <video src={item.videoSrc} className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline />
@@ -365,10 +365,14 @@ const CardWheelSlider = ({
                       </span>
                     )}
                   </div>
-                  <div className={cn("flex flex-col gap-1.5 px-1 py-1", centerText && "items-center text-center")}>
-                    <h3 className="text-[length:var(--text-h3)] font-bold leading-tight text-deep-foreground tracking-tight">{item.title}</h3>
+                  <div className={cn("flex flex-col gap-1.5 px-1 py-1 min-w-0", centerText && "items-center text-center")}>
+                    <h3 className="text-[length:var(--text-h3)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] leading-tight tracking-[var(--heading-tracking)] text-deep-foreground min-w-0 break-words [overflow-wrap:anywhere] [word-break:break-word] hyphens-auto">
+                      {item.title}
+                    </h3>
                     {showDescription && item.description && (
-                      <p className="text-xs md:text-sm text-deep-foreground/75 leading-relaxed text-pretty">{item.description}</p>
+                      <p className="text-xs md:text-sm text-deep-foreground/75 leading-relaxed text-pretty min-w-0 break-words [overflow-wrap:anywhere]">
+                        {item.description}
+                      </p>
                     )}
                   </div>
                 </div>
