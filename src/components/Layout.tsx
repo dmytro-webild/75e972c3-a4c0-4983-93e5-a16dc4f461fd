@@ -11,7 +11,7 @@ export default function Layout() {
           logoSrc="https://werk-that-works.lovable.app/__l5e/assets-v1/640e05ef-d0e8-428c-bd5d-e0dd7586dc9a/marketing-werk-logo.png"
           navItems={[
             {
-              name: "Leistungen",
+              name: "",
               href: "#platform"
             },
             {
@@ -19,11 +19,11 @@ export default function Layout() {
               href: "#work"
             },
             {
-              name: "Beispielvideos",
+              name: "Referenzen",
               href: "#testimonial-particle-road-1"
             },
             {
-              name: "Mehr als Präsenz",
+              name: "",
               href: "#pricing"
             },
             {
