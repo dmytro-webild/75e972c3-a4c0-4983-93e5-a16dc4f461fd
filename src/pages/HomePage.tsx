@@ -47,7 +47,7 @@ export default function HomePage() {
               label: "Stelle uns deine unverbindliche Anfrage",
               title: "Kennenlernen & Strategie",
               description: "Wir lernen deinen Betrieb, deine Leistungen, Mitarbeiter und Ziele kennen und definieren passende Contentthemen.",
-              imageSrc: "https://images.pexels.com/photos/3379937/pexels-photo-3379937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3379937",
+              imageSrc: "https://images.pexels.com/photos/7096341/pexels-photo-7096341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7096341",
               imageAlt: "Monatlicher Medientag vor Ort im Handwerksbetrieb",
               cta: {
                 text: "Kostenlose Anfrage stellen",
@@ -58,7 +58,7 @@ export default function HomePage() {
               label: "Video- und Fotoproduktion",
               title: "Monatlicher Medientag",
               description: "Unsere Videografen kommen zu dir und produzieren echte Aufnahmen aus deinem Arbeitsalltag.",
-              imageSrc: "https://images.pexels.com/photos/3379937/pexels-photo-3379937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3379937",
+              imageSrc: "https://images.pexels.com/photos/7096341/pexels-photo-7096341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7096341",
               imageAlt: "Foto und Videoproduktion vor Ort auf der Baustelle",
               cta: {
                 text: "Kostenlose Anfrage stellen",
