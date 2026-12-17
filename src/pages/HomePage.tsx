@@ -280,7 +280,7 @@ export default function HomePage() {
           title="Noch Fragen? Lass uns Klartext reden."
           description="Eine gute Zusammenarbeit beginnt mit klaren Erwartungen. Hier findest du Antworten auf die häufigsten Fragen."
           contactLabel="Lieber persönlich sprechen?"
-          contactTitle="Ruf uns gerne an unter +49 15679 400 850 oder erstelle deine Anfrage."
+          contactTitle="Ruf uns gerne an unter 04221 2959946 oder erstelle deine Anfrage."
           contactButton={{
             text: "Kostenlosen Check anfragen",
             href: "#contact"
@@ -356,7 +356,7 @@ export default function HomePage() {
           placeholders={{
             name: "Max Mustermann",
             role: "Geschäftsführer / Inhaber",
-            phone: "+49 15679 400 850",
+            phone: "04221 2959946",
             email: "",
             company: "Mustermann Handwerk GmbH",
             topic: "Bitte wählen Sie Ihr Gewerk..."

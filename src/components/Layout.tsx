@@ -36,8 +36,8 @@ export default function Layout() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "+49 15679 400 850",
-            href: "tel:+4915679400850"
+            text: "04221 2959946",
+            href: "tel:042212959946"
           }}
         />
       </header>
